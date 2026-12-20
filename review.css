@@ -47,3 +47,53 @@ button {
     border: none;
     cursor: pointer;
 }
+
+
+/* Movies Section */
+.movies-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 30px;
+    align-items: start;
+}
+
+.movies-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+}
+
+.movies-card img {
+    width: 100%;
+    max-width: 220px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.movies-card h2 {
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+.movies-card p {
+    line-height: 1.5;
+}
+
+.movies-card a {
+    margin: 5px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .movies-container {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .movies-card img {
+        max-width: 200px;
+    }
+}
